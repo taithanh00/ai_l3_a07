@@ -1,0 +1,17 @@
+{
+  "tools": {
+    "read_file": "allow",
+    "set_plan": "allow",
+    "update_step": "allow",
+    "note": "allow",
+    "run_tests": "allow",
+    "edit_file": "allow",
+    "run_command": "allow",
+    "delete_file": "ask"
+  },
+  "protected_paths": [".env", ".env.*", "*.pem", "*.key", ".git", ".agent", ".github"],
+  "commands": {
+    "allow": [["git", "status"], ["git", "diff"], ["git", "log", "--oneline"]],
+    "ask": [["git", "stash"]]
+  }
+}

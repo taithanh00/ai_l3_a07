@@ -1,0 +1,17 @@
+{
+  "default_mode": "plan",
+  "tools": {
+    "read_file": "read",
+    "set_plan": "state",
+    "note": "state",
+    "update_step": "state",
+    "run_tests": "execute",
+    "edit_file": "write",
+    "delete_file": "write",
+    "run_command": "execute"
+  },
+  "modes": {
+    "plan": ["read_file", "set_plan", "note"],
+    "execute": ["read_file", "set_plan", "note", "update_step", "run_tests", "edit_file", "delete_file", "run_command"]
+  }
+}
